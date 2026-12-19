@@ -199,7 +199,7 @@ function buildEpisodeRow(ep: SeriesEpisode): HTMLElement {
   row.appendChild(detail)
 
   main.addEventListener('click', () => {
-    const open = detail.hidden
+    const open = detail.hidden !== false
     detail.hidden = !open
     main.setAttribute('aria-expanded', open ? 'true' : 'false')
     row.classList.toggle('open', open)
